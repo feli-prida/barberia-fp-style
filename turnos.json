@@ -1,0 +1,18 @@
+[
+    {
+        "cliente": "juan perez",
+        "telefono": "2223483358",
+        "servicio": "Corte de Pelo",
+        "precio": 9000,
+        "dia": "Sábado",
+        "hora": "10:00"
+    },
+    {
+        "cliente": "juan perez",
+        "telefono": "2223483358",
+        "servicio": "Corte + Barba",
+        "precio": 12000,
+        "dia": "Lunes",
+        "hora": "10:00"
+    }
+]

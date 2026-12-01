@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegir Día y Horario | F.P STYLE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <span class="badge-marca">EST. BARBERÍA</span>
+        <h1>F.P STYLE</h1>
+        <p>Seleccioná el día y la hora para tu turno</p>
+    </header>
+
+    <main class="contenedor">
+        <div class="resumen-reserva">
+            <h3>Tu selección:</h3>
+            <p id="resumen-servicio">Cargando servicio...</p>
+            <p id="resumen-precio">Total a abonar en el local: $0</p>
+        </div>
+
+        <form action="procesar_venta.php" method="POST" id="form-reserva">
+            <input type="hidden" name="servicio" id="input-servicio">
+            <input type="hidden" name="precio" id="input-precio">
+            <input type="hidden" name="dia" id="input-dia" required>
+            <input type="hidden" name="hora" id="input-hora" required>
+
+            <div class="seccion-paso">
+                <h3>1. Elegí el día (Lunes a Sábado)</h3>
+                <div class="grid-casillas" id="contenedor-dias">
+                    <button type="button" class="casilla" data-valor="Lunes">Lunes</button>
+                    <button type="button" class="casilla" data-valor="Martes">Martes</button>
+                    <button type="button" class="casilla" data-valor="Miércoles">Miércoles</button>
+                    <button type="button" class="casilla" data-valor="Jueves">Jueves</button>
+                    <button type="button" class="casilla" data-valor="Viernes">Viernes</button>
+                    <button type="button" class="casilla" data-valor="Sábado">Sábado</button>
+                </div>
+            </div>
+
+            <div class="seccion-paso">
+                <h3>2. Elegí el horario (10:00 a 20:00)</h3>
+                <div class="grid-casillas" id="contenedor-horarios"></div>
+            </div>
+
+            <div class="seccion-paso">
+                <h3>3. Tus datos</h3>
+                <div class="grupo-input">
+                    <label for="cliente">Nombre y Apellido:</label>
+                    <input type="text" id="cliente" name="cliente" placeholder="Ej: Juan Pérez" required>
+                </div>
+                <div class="grupo-input">
+                    <label for="telefono">Teléfono / WhatsApp:</label>
+                    <input type="text" id="telefono" name="telefono" placeholder="Ej: 2223 45 66 78" required>
+                </div>
+            </div>
+
+            <div class="acciones-finales">
+                <a href="index.html" class="btn-volver">← Volver</a>
+                <button type="submit" class="btn-confirmar">Confirmar Turno</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

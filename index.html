@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F.P STYLE | Turnos Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <span class="badge-marca">EST. BARBERÍA</span>
+        <h1>F.P STYLE</h1>
+        <p>Elegí tu servicio y reservá tu lugar</p>
+        <a href="#servicios" class="btn-bajar">Ver servicios ↓</a>
+    </header>
+
+    <main id="servicios" class="contenedor">
+        <h2>Nuestros Servicios</h2>
+
+        <div class="grid-servicios">
+            <!-- Servicio Principal: Corte a $9000 -->
+            <div class="tarjeta-servicio">
+                <div>
+                    <h3>Corte de Pelo</h3>
+                    <p class="descripcion">Corte clásico o degradé (fade) con terminación a navaja.</p>
+                </div>
+                <div>
+                    <p class="precio">$9.000</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Corte de Pelo', 9000)">
+                        Agendar turno
+                    </button>
+                </div>
+            </div>
+
+            <!-- Servicios extra opcionales -->
+            <div class="tarjeta-servicio">
+                <div>
+                    <h3>Corte + Barba</h3>
+                    <p class="descripcion">Corte completo más perfilado de barba.</p>
+                </div>
+                <div>
+                    <p class="precio">$12.000</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Corte + Barba', 12000)">
+                        Agendar turno
+                    </button>
+                </div>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <div>
+                    <h3>Solo Barba</h3>
+                    <p class="descripcion">Arreglo, rebaje y perfilado con navaja.</p>
+                </div>
+                <div>
+                    <p class="precio">$5.000</p>
+                    <button class="btn-agregar" onclick="agregarAlCarrito('Solo Barba', 5000)">
+                        Agendar turno
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Carrito inferior (arranca oculto hasta que elijan algo) -->
+    <div id="carrito-barra" class="carrito-inferior oculto">
+        <div class="carrito-info">
+            <span id="carrito-detalle">Servicio: Ninguno</span>
+            <strong id="carrito-total">Total: $0</strong>
+        </div>
+        <div class="carrito-acciones">
+            <button class="btn-vaciar" onclick="vaciarCarrito()">Cancelar</button>
+            <a href="reserva.html" class="btn-terminar">Terminar de agendar turno</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
