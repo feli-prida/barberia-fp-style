@@ -44,14 +44,14 @@ El proyecto divide la parte visual (lo que ve el cliente) de la lógica que guar
 
 
 
-asi se ve el inicio de la pagina, en este caso ya con la confirmacion abajo porque elegi el servicio de corte de pelo
+asi se ve el inicio de la pagina, en este caso ya con la confirmacion del servicio abajo, porque elegi el servicio de corte de pelo
 
 
    <img width="1594" height="752" alt="Captura" src="https://github.com/user-attachments/assets/5fe38d4d-9f0e-4b6a-903d-fdcc47a325d0" />
 
 
 
-asi se ve la parte de la reserva una vez confirmado el servicio
+asi se ve la parte de la reserva una vez que presionas terminar de agendar turno
    <img width="1599" height="735" alt="fp style reserva" src="https://github.com/user-attachments/assets/e0c0734e-4e46-4be0-bbb2-a1254989242d" />
 
 asi se ve el turno una vez ya se agenda, luego de completar dia, hora, nombre y apellido, y numero de telefono
