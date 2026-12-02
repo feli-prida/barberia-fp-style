@@ -38,3 +38,27 @@ El proyecto divide la parte visual (lo que ve el cliente) de la lógica que guar
 2. Abrir **XAMPP Control Panel** e iniciar **Apache** y **MySQL**.
 3. Ingresar desde el navegador a:
    `http://localhost/barberia/index.html`
+
+
+
+
+
+
+asi se ve el inicio de la pagina
+
+
+   <img width="1594" height="752" alt="Captura" src="https://github.com/user-attachments/assets/5fe38d4d-9f0e-4b6a-903d-fdcc47a325d0" />
+
+
+
+asi se ve la parte de la reserva
+   <img width="1599" height="735" alt="fp style reserva" src="https://github.com/user-attachments/assets/e0c0734e-4e46-4be0-bbb2-a1254989242d" />
+
+asi se ve el turno una vez ya se agenda
+   <img width="1572" height="654" alt="Captura turno ya agendado" src="https://github.com/user-attachments/assets/cad5fff1-6176-492f-b60f-908fca9ce54b" />
+
+
+asi se ve si queres agendar un turno ya ocupado
+<img width="1600" height="572" alt="Captura turno ocupado" src="https://github.com/user-attachments/assets/e1ba1864-cfaf-46df-b8dc-53f13e98d5db" />
+
+
