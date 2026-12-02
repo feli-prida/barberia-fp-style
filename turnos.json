@@ -14,5 +14,13 @@
         "precio": 12000,
         "dia": "Lunes",
         "hora": "10:00"
+    },
+    {
+        "cliente": "felipe prida",
+        "telefono": "2223483358",
+        "servicio": "Corte de Pelo",
+        "precio": 9000,
+        "dia": "Lunes",
+        "hora": "12:00"
     }
 ]
